@@ -10,9 +10,7 @@
 ## GitHub Statistics
 
 <div align="center">
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thetwelvedev&bg_color=0d1117&color=58a6ff&line=24bdff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
-
+  <img width="100%" src="https://gitshine.com/graph?username=thetwelvedev&bg_color=0d1117&color=58a6ff&line=24bdff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
 </div>
 
 <div align="center">
