@@ -1,87 +1,138 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0b0b64&height=120&section=header"/>
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=000080&size=35&center=true&vCenter=true&width=1000&lines=Hi,+my+name+is+Leonado+Castro;I'm+22+years+old;I+am+from+Brazil;I'm+a+Computer+Science+student+at+UFRR;Be+Welcome!+:%29)
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=thetwelvedev&bg_color=0d1117&color=244c98&line=24bdff&point=403d3d&area=true&hide_border=true)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0b0b64&height=120&section=header"/>
 
 <div align="center">
-  <img width="45%" height="200px" src="https://github-readme-stats.vercel.app/api?username=thetwelvedev&show_icons=true&hide_border=true&theme=holi&bg_color=0d1117" alt="Leonardo Castro github stats" />
-  <img width="45%" height="200px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thetwelvedev&layout=compact&langs_count=8&hide_border=true&theme=holi&bg_color=0d1117" />
+
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=38BDF8&size=30&center=true&vCenter=true&width=1000&lines=Hi%2C+my+name+is+Leonardo+Castro;I'm+22+years+old;I+am+from+Brazil;Computer+Science+graduate+from+UFRR;Welcome+to+my+GitHub!"/>
+
 </div>
-<div align="left">
-  <img width="45%" height="200px" src="https://github-profile-trophy.vercel.app/?username=thetwelvedev&theme=holi&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
-    <img align="right"  width="45%" height="200px" src="https://github-readme-stats.vercel.app/api/wakatime?username=thetwelvedev&layout=compact&cache_seconds=1800&hide_border=true&theme=holi&bg_color=0d1117" alt=" Leonardo Castro's WakaTime Stats" />
-</div>
+
+## GitHub Statistics
+
 <div align="center">
-  <br>
-  <img width="45%" height="200px" src="https://github-readme-streak-stats.herokuapp.com/?user=thetwelvedev&hide_border=true&theme=Blueberry" alt="GitHub Contributions" />
+
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=thetwelvedev&bg_color=0d1117&color=58a6ff&line=24bdff&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+
 </div>
+
+<div align="center">
+
+  <img width="48%" src="https://github-stats-extended.vercel.app/api?username=thetwelvedev&show_icons=true&hide_border=true&theme=holi&bg_color=0d1117&include_all_commits=true" alt="GitHub Stats"/>
+
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=thetwelvedev&layout=compact&langs_count=8&hide_border=true&theme=holi&bg_color=0d1117" alt="Most Used Languages"/>
+
+</div>
+
+<div align="center">
+
+  <img width="48%" src="https://streak-stats.demolab.com?user=thetwelvedev&hide_border=true&theme=blueberry&background=0D1117" alt="GitHub Streak"/>
+
+  <img width="48%" src="https://github-stats-extended.vercel.app/api/wakatime?username=thetwelvedev&layout=compact&hide_border=true&theme=holi&bg_color=0d1117" alt="WakaTime Stats"/>
+
+</div>
+
+### GitHub Trophies
+
+<div align="center">
+
+  <img width="100%" src="https://github-trophies.devomb.com/?username=thetwelvedev&theme=holi&row=1&column=6&no-bg=true&no-frame=true&margin-w=10" alt="GitHub Trophies"/>
+
+</div>
+
+---
 
 ## My Skills
 
-### Main Stack:
+### Main Stack
 
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)&nbsp;
+![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)&nbsp;
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
 
-### Secundary Stack:
+### Secondary Stack
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)&nbsp;
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Studying in this moment:
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)&nbsp;
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)&nbsp;
+### Currently Studying
 
-<!-- 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)&nbsp;
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)&nbsp;
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)&nbsp;
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)&nbsp;
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+<!--
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 -->
 
-### Frameworks & Library:
+### Additional Technologies
 
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
-### Workstation Tools:
+### Development Tools
 
-![VScode](https://img.shields.io/badge/vscode-4285F4?style=for-the-badge&logo=vscode&logoColor=white)&nbsp;
-![Intellij Idea](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)&nbsp;
-![PyCharm](https://img.shields.io/badge/PyCharm-000000.svg?&style=for-the-badge&logo=PyCharm&logoColor=white)&nbsp;
-![ArduinoIDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)&nbsp;
-![Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&color=525252)&nbsp;
-![AndroidStudio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)&nbsp;
+![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-525252?style=for-the-badge&logo=googlecolab&logoColor=F9AB00)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 
-### Projects:
-#### Group
+---
+
+## Projects
+
+### Group Projects
+
 - [Trave Passagens Aéreas](https://github.com/thetwelvedev/projeto-poo)
 - [Processador 8 bits](https://github.com/thetwelvedev/AOC_LeonardoCastroAlefeAlves_UFRR_2024)
 - [Projeto de Corretor Postural](https://github.com/thetwelvedev/MIC_Hands_on_Arthur_Ramos_Leonardo_Castro)
 - [Monitoramento de Pacientes em Condições de Risco](https://github.com/ArthurRamos26/Maloca-das-i-coisas-Hands-on-Intermidiate)
 - [Pulseira de Monitoramento de Pacientes em Condições de Risco](https://github.com/thetwelvedev/MIC-Hands-on-Advanced)
 - [Minisudo](https://github.com/thetwelvedev/FinalProject_OS_UFRR_Desc_9_2025)
+
 <!--
-#### Individual
+### Individual Projects
 -->
 
-## Contacts:
+---
 
-<div
-  <a href="https://www.instagram.com/__lv12__" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=twelve.programming@gmail.com&su=Informações sobre sua Carreira Acadêmica&body=Olá Leonardo Castro,%0A%0AMeu nome é [Seu Nome] e estou interessado em saber mais sobre sua carreira acadêmica. Você poderia me passar algumas informações?%0A%0AAgradeço pela atenção!%0A%0AAtenciosamente,%0A[Seu Nome]" target="_blank">
-  <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white">
+## Contact Me
+
+<div align="center">
+
+  <a href="https://www.instagram.com/__lv12__/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  <a href="https://www.linkedin.com/in/leonardo-castro-65202b297" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://www.youtube.com/@Leo-ue9xv" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-  <img src="https://img.shields.io/badge/Contador%20de%20Visitas-000000?style=for-the-badge&logo=counter&logoColor=white" alt="Texto Contador">
-  <img src="https://profile-counter.glitch.me/thetwelvedev/count.svg" alt="Contador de visitas">
+
+  <a href="mailto:twelve.programming@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/leonardo-castro-65202b297">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="https://www.youtube.com/@Leo-ue9xv">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+  </a>
+
 </div>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0b0b64&height=120&section=footer"/>
+---
+
+<div align="center">
+
+  ### Profile Views
+
+  <img src="https://komarev.com/ghpvc/?username=thetwelvedev&label=PROFILE+VIEWS&color=0b0b64&style=for-the-badge" alt="Profile Views"/>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0b0b64&height=120&section=footer"/>
